@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: jetson-realtime
+message: Software snapshot of the stereo pose pipeline. Authors plan a 2027 paper and further optimization. Cite this repository until the preprint is available.
+type: software
+license: Apache-2.0
+repository-code: https://github.com/tzmtzm04/jetson-realtime
+abstract: Real-time binocular 3D human pose from a side-by-side video stream.
+keywords:
+  - stereo
+  - human pose
+  - triangulation
+  - realtime
+  - jetson
+version: 1.0

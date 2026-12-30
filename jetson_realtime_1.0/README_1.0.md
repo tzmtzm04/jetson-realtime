@@ -15,3 +15,5 @@
 ```bash
 bash jetson_realtime_0.9/scripts/pack_binary.sh
 ```
+
+预印本出来之前，请引用本仓库（`CITATION.cff`）。第三方说明见 `NOTICE`。许可 Apache-2.0。

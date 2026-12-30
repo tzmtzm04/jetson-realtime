@@ -29,6 +29,11 @@ cp -a "$ROOT"/build/libnvjpg_vic_eyes.so \
 rsync -a --exclude '__pycache__' --exclude '*.pyc' "$ROOT/models/" "$DEST/models/"
 rsync -a --exclude '__pycache__' --exclude '*.pyc' "$ROOT/calib/" "$DEST/calib/"
 cp -a "$ROOT/scripts/run_full_flow.py" "$ROOT/scripts/run_capture_flow.py" "$ROOT/scripts/build_engine.sh" "$DEST/scripts/"
+for f in LICENSE NOTICE CITATION.cff; do
+  if [[ -f "$ROOT/$f" ]]; then
+    cp -a "$ROOT/$f" "$DEST/$f"
+  fi
+done
 
 cat > "$DEST/README.md" <<'EOF'
 # 双目人体姿态 1.0
@@ -89,6 +94,18 @@ bash scripts/build_engine.sh
 ```
 
 这会用目录里的 `models/yolo26n-pose_b2.onnx` 生成 `models/yolo26n-pose_fp16_b2.trt`。
+
+## 引用
+
+作者计划在 2027 年发表论文，并继续优化这条流程。预印本出来之前，请引用本仓库（`CITATION.cff`）。
+
+## 致谢
+
+见 `NOTICE`。简要包括：Ultralytics YOLO26-pose 与 LetterBox 几何、OpenCV、NVIDIA TensorRT / VIC / NVJPG、Pose2Sim 的标定与三角化实践、One Euro Filter、COCO-17。
+
+## 许可
+
+Apache-2.0。第三方说明见 `NOTICE`。
 EOF
 
 cat > "$DEST/README_1.0.md" <<'EOF'
@@ -109,6 +126,8 @@ cat > "$DEST/README_1.0.md" <<'EOF'
 ```bash
 bash jetson_realtime_0.9/scripts/pack_binary.sh
 ```
+
+预印本出来之前，请引用本仓库（`CITATION.cff`）。第三方说明见 `NOTICE`。许可 Apache-2.0。
 EOF
 
 cat > "$DEST/PYTHONPATH.env" <<'EOF'

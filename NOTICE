@@ -1,0 +1,19 @@
+jetson-realtime
+Apache-2.0
+
+Acknowledgments (ideas and code we build on)
+
+Not vendored (runtime / weights / numerical reference)
+- NVIDIA CUDA, TensorRT, GStreamer NVMM, NvBuf/VIC, NVJPG: NVIDIA SDKs
+- OpenCV: Apache-2.0
+- NumPy: BSD
+- Ultralytics YOLO26-pose weights and LetterBox geometry:
+  https://github.com/ultralytics/ultralytics
+  This repo ships YOLO26n-pose weights, ONNX, and TensorRT engines built from them.
+- Pose2Sim (David Pagnon), BSD-3-Clause: stereo calibration notes and
+  triangulation practice.
+  https://github.com/perfanalytics/pose2sim
+- One Euro Filter (Casiez, Roussel, Vogel): 2D keypoint smoothing
+- COCO-17 keypoint layout (Microsoft COCO)
+
+Replace this camera's calib/stereo_sbs.json if you use a different stereo pair.

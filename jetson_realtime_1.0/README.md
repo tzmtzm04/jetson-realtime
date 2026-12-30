@@ -56,3 +56,15 @@ bash scripts/build_engine.sh
 ```
 
 这会用目录里的 `models/yolo26n-pose_b2.onnx` 生成 `models/yolo26n-pose_fp16_b2.trt`。
+
+## 引用
+
+作者计划在 2027 年发表论文，并继续优化这条流程。预印本出来之前，请引用本仓库（`CITATION.cff`）。
+
+## 致谢
+
+见 `NOTICE`。简要包括：Ultralytics YOLO26-pose 与 LetterBox 几何、OpenCV、NVIDIA TensorRT / VIC / NVJPG、Pose2Sim 的标定与三角化实践、One Euro Filter、COCO-17。
+
+## 许可
+
+Apache-2.0。第三方说明见 `NOTICE`。
