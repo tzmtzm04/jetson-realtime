@@ -1,0 +1,9 @@
+pack_mode=source
+portable=1
+assets=copied
+name=jetson_realtime_0.9
+packed_at=2026-12-30T14:50:00+08:00
+base=jetson_realtime_1.0
+note=未编译源码；二进制交付见并列 jetson_realtime_1.0
+arch=aarch64
+python=3.10
